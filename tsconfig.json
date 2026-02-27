@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/middleware.js", "src/app/page.tsx", "src/app/loading.tsx", "src/app/layout.tsx", "src/components/dog/DogCard.jsx", "src/components/dog/DogList.jsx"  ],
   "exclude": ["node_modules"]
 }
